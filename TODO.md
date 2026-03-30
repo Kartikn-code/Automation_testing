@@ -1,0 +1,1 @@
+# TODO: Fix Playwright Test Issue\n\n- [x] Step 1: Edit tests/example.spec.ts to fix title expectation (match "InternsPortal").\n- [x] Step 2: Re-run the test command to verify fix.\n- [ ] Step 3: Review new results/report, fix any subsequent locator issues if needed.\n- [ ] Step 4: Mark complete.
