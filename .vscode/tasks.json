@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run TypeScript File",
+      "type": "shell",
+      "command": "sh",
+      "args": [
+        "-c",
+        "cd ${workspaceFolder} && ./node_modules/.bin/tsc ${file} --outDir /tmp --skipLibCheck && node /tmp/$(basename ${file} .ts).js"
+      ],
+      "group": {
+        "kind": "run",
+        "isDefault": true
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "problemMatcher": []

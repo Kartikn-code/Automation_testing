@@ -8,7 +8,7 @@ test("Login page test - valid user", async ({ page }) => {
   await page.getByLabel("E-mail / User ID").fill("adminuser@gmail.com");
 
   // 3. Enter password
-  await page.getByLabel("Password").fill("Password@123");
+  await page.getByRole("textbox", { name: "Password" }).fill("Password@123");
 
   // 4. Click login button
   await page.getByRole("button", { name: "Log in" }).click();
