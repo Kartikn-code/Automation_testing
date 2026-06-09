@@ -3,7 +3,7 @@
     "target": "ES2022",
     "lib": ["ES2022"],
     "module": "commonjs",
-    "moduleResolution": "bundler",
+    "moduleResolution": "node",
     "strict": true,
     "noEmit": true,
     "esModuleInterop": true,
@@ -13,6 +13,6 @@
     "allowSyntheticDefaultImports": true,
     "types": ["@playwright/test", "node"]
   },
-  "include": ["tests/**/*.ts", "playwright.config.ts"],
+  "include": ["tests/**/*.ts", "playwright.config.ts", "Practice_Session/**/*.ts"],
   "exclude": ["node_modules"]
 }
